@@ -1,0 +1,67 @@
+{
+  "version": "1.0",
+  "notes": "?",
+  "fecha": "2026-12-20 07:16",
+  "opciones": [
+    {
+      "tipo": "titulo",
+      "texto": "Ambiente"
+    },
+    {
+      "id": "nieve",
+      "tipo": "switch",
+      "texto": "Nieve cayendo"
+    },
+    {
+      "id": "nieve_cantidad",
+      "tipo": "opciones",
+      "texto": "Cantidad de nieve"
+    },
+    {
+      "id": "destellos",
+      "tipo": "switch",
+      "texto": "Destellos brillantes"
+    },
+    {
+      "id": "luces",
+      "tipo": "switch",
+      "texto": "Luces parpadeando"
+    },
+    {
+      "tipo": "titulo",
+      "texto": "Rendimiento"
+    },
+    {
+      "id": "fluidez",
+      "tipo": "opciones",
+      "texto": "Fluidez de las animaciones"
+    },
+    {
+      "tipo": "titulo",
+      "texto": "Ascensor"
+    },
+    {
+      "id": "saltar_cronometro",
+      "tipo": "switch",
+      "texto": "Saltar Cronometro del ascensor"
+    }
+  ],
+  "nuevas": [
+    "Nieve cayendo",
+    "Cantidad de nieve",
+    "Destellos brillantes",
+    "Luces parpadeando",
+    "Fluidez de las animaciones",
+    "Saltar Cronometro del ascensor"
+  ],
+  "exe": {
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.0/RegaloConeja.exe",
+    "sha256": "5317af42ed4110b2b51c54f45e8a661f7c730f731859de277238bc072ae24780",
+    "size": 20455568
+  },
+  "py": {
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.0/launcher_navidad.py",
+    "sha256": "fc5e0dff83857277ad52b6717ed64499f7cfded296b644bd79b55aaa0899fb4c",
+    "size": 60957
+  }
+}
