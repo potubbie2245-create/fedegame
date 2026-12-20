@@ -1,7 +1,7 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "notes": "?",
-  "fecha": "2026-12-20 07:39",
+  "fecha": "2026-12-20 07:47",
   "opciones": [
     {
       "tipo": "titulo",
@@ -44,17 +44,24 @@
       "id": "saltar_cronometro",
       "tipo": "switch",
       "texto": "Saltar Cronometro del ascensor"
+    },
+    {
+      "id": "saltar_espera_escotilla",
+      "tipo": "switch",
+      "texto": "Saltar espera de 5 min de la escotilla"
     }
   ],
-  "nuevas": [],
+  "nuevas": [
+    "Saltar espera de 5 min de la escotilla"
+  ],
   "exe": {
-    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.4/RegaloConeja.exe",
-    "sha256": "25e9bffb0a4fcda071df8a5d2b6a04f27edccf35ec66bb20353774406684a2ab",
-    "size": 21521048
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.5/RegaloConeja.exe",
+    "sha256": "4a11365ef165d7ff80a7316bc036b6f8ecfda5b402faeb011e618263ae5269d2",
+    "size": 22613702
   },
   "py": {
-    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.4/launcher_navidad.py",
-    "sha256": "26ad4de5fcc3b79cacb77918cf62b20e8b595188926351ea90286ad7fd0e3ad0",
-    "size": 1438484
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.5/launcher_navidad.py",
+    "sha256": "75582730b210619604ac31b0ddae7288eb8aa5a6300a9445f726b6b0eba793dc",
+    "size": 1444726
   }
 }
