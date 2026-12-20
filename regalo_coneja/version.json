@@ -1,7 +1,7 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "notes": "?",
-  "fecha": "2026-12-20 07:47",
+  "fecha": "2026-12-20 09:06",
   "opciones": [
     {
       "tipo": "titulo",
@@ -51,17 +51,15 @@
       "texto": "Saltar espera de 5 min de la escotilla"
     }
   ],
-  "nuevas": [
-    "Saltar espera de 5 min de la escotilla"
-  ],
+  "nuevas": [],
   "exe": {
-    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.5/RegaloConeja.exe",
-    "sha256": "4a11365ef165d7ff80a7316bc036b6f8ecfda5b402faeb011e618263ae5269d2",
-    "size": 22613702
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.6/RegaloConeja.exe",
+    "sha256": "8fc7b4e201eb0b1f6426e4eefc13c7528a33c1d4c2cfc1261d36bed223ace126",
+    "size": 22612633
   },
   "py": {
-    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.5/launcher_navidad.py",
-    "sha256": "75582730b210619604ac31b0ddae7288eb8aa5a6300a9445f726b6b0eba793dc",
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.6/launcher_navidad.py",
+    "sha256": "a20cb4df4b09bce1d96fa0d35dda089013c4010e0dcdbf2b7806605ff53b07a6",
     "size": 1444726
   }
 }
