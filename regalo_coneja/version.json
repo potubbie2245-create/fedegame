@@ -1,7 +1,7 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "notes": "?",
-  "fecha": "2026-12-20 07:16",
+  "fecha": "2026-12-20 07:20",
   "opciones": [
     {
       "tipo": "titulo",
@@ -46,22 +46,15 @@
       "texto": "Saltar Cronometro del ascensor"
     }
   ],
-  "nuevas": [
-    "Nieve cayendo",
-    "Cantidad de nieve",
-    "Destellos brillantes",
-    "Luces parpadeando",
-    "Fluidez de las animaciones",
-    "Saltar Cronometro del ascensor"
-  ],
+  "nuevas": [],
   "exe": {
-    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.0/RegaloConeja.exe",
-    "sha256": "5317af42ed4110b2b51c54f45e8a661f7c730f731859de277238bc072ae24780",
-    "size": 20455568
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.1/RegaloConeja.exe",
+    "sha256": "57a1707f05dd1da02b536b59f5fdfab080639582509b148426132df6e4d3cec7",
+    "size": 20455844
   },
   "py": {
-    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.0/launcher_navidad.py",
-    "sha256": "fc5e0dff83857277ad52b6717ed64499f7cfded296b644bd79b55aaa0899fb4c",
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.1/launcher_navidad.py",
+    "sha256": "13c5f96ab55903a524d571e0e2dab435078480d4b5abcab2ee31752b60d04e2e",
     "size": 60957
   }
 }
