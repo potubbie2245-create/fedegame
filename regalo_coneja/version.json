@@ -1,7 +1,7 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "notes": "?",
-  "fecha": "2026-12-20 07:34",
+  "fecha": "2026-12-20 07:39",
   "opciones": [
     {
       "tipo": "titulo",
@@ -48,13 +48,13 @@
   ],
   "nuevas": [],
   "exe": {
-    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.3/RegaloConeja.exe",
-    "sha256": "12d4a6adb0b02f3640b09159d644685080576f57fb19ed1fd80fa57e8a3183ba",
-    "size": 21247571
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.4/RegaloConeja.exe",
+    "sha256": "25e9bffb0a4fcda071df8a5d2b6a04f27edccf35ec66bb20353774406684a2ab",
+    "size": 21521048
   },
   "py": {
-    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.3/launcher_navidad.py",
-    "sha256": "94916f354720a15c97cf34b7972e01488d8a5cb63f6405ac2634c2d444b9a087",
-    "size": 1087028
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.4/launcher_navidad.py",
+    "sha256": "26ad4de5fcc3b79cacb77918cf62b20e8b595188926351ea90286ad7fd0e3ad0",
+    "size": 1438484
   }
 }
