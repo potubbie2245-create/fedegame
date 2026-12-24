@@ -1,7 +1,7 @@
 {
-  "version": "1.7",
-  "notes": "?",
-  "fecha": "2026-12-20 16:11",
+  "version": "1.8",
+  "notes": "algo",
+  "fecha": "2026-12-24 10:07",
   "opciones": [
     {
       "tipo": "titulo",
@@ -28,6 +28,16 @@
       "texto": "Luces parpadeando"
     },
     {
+      "id": "sonidos",
+      "tipo": "switch",
+      "texto": "Sonidos navideños"
+    },
+    {
+      "id": "trineo",
+      "tipo": "switch",
+      "texto": "Trineo de Papá Noel"
+    },
+    {
       "tipo": "titulo",
       "texto": "Rendimiento"
     },
@@ -38,7 +48,32 @@
     },
     {
       "tipo": "titulo",
-      "texto": "Ascensor"
+      "texto": "BETAGAME"
+    },
+    {
+      "id": "vincular_betagame",
+      "tipo": "switch",
+      "texto": "¿Quieres vincular \"BETAGAME.exe\" al botón de jugar?"
+    },
+    {
+      "id": "inferno",
+      "tipo": "switch",
+      "texto": "¿Deseas activar el momento Inferno?"
+    },
+    {
+      "id": "agregar_inferno",
+      "tipo": "switch",
+      "texto": "¿Agregar al payaso Inferno?"
+    },
+    {
+      "id": "inferno2",
+      "tipo": "switch",
+      "texto": "¿Activar el momento Inferno 2?"
+    },
+    {
+      "id": "beta_soldado",
+      "tipo": "switch",
+      "texto": "¿Activar Beta Soldado Juego 1?"
     },
     {
       "id": "saltar_cronometro",
@@ -51,20 +86,28 @@
       "texto": "Saltar espera de 5 min de la escotilla"
     }
   ],
-  "nuevas": [],
+  "nuevas": [
+    "Sonidos navideños",
+    "Trineo de Papá Noel",
+    "¿Quieres vincular \"BETAGAME.exe\" al botón de jugar?",
+    "¿Deseas activar el momento Inferno?",
+    "¿Agregar al payaso Inferno?",
+    "¿Activar el momento Inferno 2?",
+    "¿Activar Beta Soldado Juego 1?"
+  ],
   "exe": {
-    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.7/RegaloConeja.exe",
-    "sha256": "0eb5134158c030a97430aa3e76476dfc956287c86b613df85edde80123d39adb",
-    "size": 23152108
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.8/RegaloConeja.exe",
+    "sha256": "bb8173226fd25f24ce13a1b234ac30ac686f4e63c3b15256a5804f5ad91f9d52",
+    "size": 29322018
   },
   "juego": {
-    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.7/BETAGAME.exe",
-    "sha256": "cfd719b5cd2a385842dfed7a6e7e070937bbe60de19e3080c7bca895fac1c284",
-    "size": 23223309
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.8/BETAGAME.exe",
+    "sha256": "356c0ea2e4d3f8749904047f73e586c132296e01f251e184d60c326d8df5ac97",
+    "size": 29393601
   },
   "py": {
-    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.7/launcher_navidad.py",
-    "sha256": "79e741f59c9002441d83361e83aa5d7a27b8e06e111479f66cd01f3977278de9",
-    "size": 2142944
+    "url": "https://github.com/potubbie2245-create/fedegame/releases/download/regalo-v1.8/launcher_navidad.py",
+    "sha256": "703c7f5324be193dd6143b580e1e20bc6ff21b85f4e80c2fe0664a4335a60f9c",
+    "size": 10460597
   }
 }
